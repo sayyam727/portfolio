@@ -434,7 +434,7 @@ a {
 }
 
 /* ===== Contact Form ===== */
-.contact-form {
+.form-card {
   background-color: var(--white);
   padding: 35px;
   border-radius: 14px;
@@ -496,19 +496,198 @@ a {
   font-size: 16px;
 }
 
-.form-success {
-  margin-top: 15px;
-  color: #16a34a;
+[hidden] {
+  display: none !important;
+}
+
+.form-title {
+  font-size: 22px;
+  color: var(--dark);
+  margin-bottom: 4px;
+}
+
+.form-note {
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.required {
+  color: #ef4444;
+}
+
+.optional {
+  font-weight: 400;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.field-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.char-count {
+  flex-shrink: 0;
+  font-size: 13px;
+  color: #64748b;
+  margin-top: 5px;
+}
+
+.char-count.near-limit {
+  color: #f59e0b;
   font-weight: 600;
+}
+
+.btn-full:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+/* Success box shown after a valid submit */
+.success-box {
   text-align: center;
+  padding: 30px 10px;
+}
+
+.success-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background-color: #dcfce7;
+  color: #16a34a;
+  font-size: 34px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.success-box h3 {
+  font-size: 24px;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+
+.success-box p {
+  margin-bottom: 25px;
+  overflow-wrap: anywhere;
+}
+
+.success-box .btn {
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 16px;
 }
 
 /* ===== Footer ===== */
 .footer {
   background-color: var(--dark);
   color: #cbd5e1;
-  text-align: center;
   padding: 25px 0;
+  font-size: 14px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-links a:hover {
+  color: var(--white);
+}
+
+/* ===== Active page link in navbar ===== */
+.nav-links a.active {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* ===== Page banner (top of inner pages) ===== */
+.page-banner {
+  background: linear-gradient(135deg, #eef2ff 0%, #ecfeff 100%);
+  padding: 60px 0;
+  text-align: center;
+}
+
+.page-banner h1 {
+  font-size: 42px;
+  color: var(--dark);
+  line-height: 1.2;
+}
+
+.page-banner p {
+  font-size: 17px;
+  margin-top: 10px;
+}
+
+.page-cta {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+/* ===== Explore cards (home page) ===== */
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.explore-card {
+  display: block;
+  background-color: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 28px 24px;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.explore-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--primary);
+  box-shadow: 0 12px 25px rgba(79, 70, 229, 0.12);
+}
+
+.explore-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: var(--white);
+  font-weight: 700;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.explore-card h3 {
+  color: var(--dark);
+  margin-bottom: 6px;
+}
+
+.explore-card p {
+  font-size: 15px;
+  margin-bottom: 14px;
+}
+
+.explore-link {
+  font-weight: 600;
+  color: var(--primary);
   font-size: 14px;
 }
 
@@ -565,6 +744,10 @@ a {
 
   .skills-grid,
   .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .explore-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -667,7 +850,28 @@ a {
     gap: 30px;
   }
 
-  .contact-form {
+  .page-banner {
+    padding: 40px 0;
+  }
+
+  .page-banner h1 {
+    font-size: 32px;
+  }
+
+  .page-banner p {
+    font-size: 16px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-links a.active {
+    background-color: #eef2ff;
+  }
+
+  .form-card {
     padding: 25px 20px;
   }
 }
@@ -684,6 +888,10 @@ a {
 
   .info-box {
     flex: 1 1 100%;
+  }
+
+  .explore-grid {
+    grid-template-columns: 1fr;
   }
 
   .logo {
