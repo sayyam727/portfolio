@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Sayyam Ali through the contact form">
+  <title>Contact | Sayyam Ali</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">Sayyam<span>.</span></a>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger button (shows on mobile only) -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Page banner -->
+  <section class="page-banner">
+    <div class="container">
+      <h1>Contact Me</h1>
+      <p>Have a question or an opportunity? Send me a message.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="contact-wrapper">
+
+        <!-- Contact info -->
+        <div class="contact-info">
+          <h3>Let's work together</h3>
+          <p>
+            I am open to internships, projects and learning opportunities.
+            Fill in the form and I will get back to you as soon as possible.
+          </p>
+          <div class="info-item">
+            <span class="info-label">Email</span>
+            <a href="mailto:2480150@szabist-isb.pk">2480150@szabist-isb.pk</a>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Location</span>
+            <span>Islamabad, Pakistan</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">GitHub</span>
+            <a href="https://github.com/sayyam727" target="_blank">github.com/sayyam727</a>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="form-card">
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3 class="form-title">Send a Message</h3>
+            <p class="form-note">Fields marked with <span class="required">*</span> are required.</p>
+
+            <div class="form-group">
+              <label for="name">Full Name <span class="required">*</span></label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" autocomplete="name">
+              <small class="error-msg" id="nameError"></small>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address <span class="required">*</span></label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+              <small class="error-msg" id="emailError"></small>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject <span class="optional">(optional)</span></label>
+              <input type="text" id="subject" name="subject" placeholder="What is this about?">
+              <small class="error-msg" id="subjectError"></small>
+            </div>
+            <div class="form-group">
+              <label for="message">Message <span class="required">*</span></label>
+              <textarea id="message" name="message" rows="6" maxlength="500" placeholder="Write your message..."></textarea>
+              <div class="field-footer">
+                <small class="error-msg" id="messageError"></small>
+                <small class="char-count" id="charCount">0 / 500</small>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">Send Message</button>
+          </form>
+
+          <!-- Success message (hidden until the form is valid) -->
+          <div class="success-box" id="successBox" hidden>
+            <div class="success-icon">&#10003;</div>
+            <h3>Message Sent!</h3>
+            <p id="successText">Thank you for contacting me. I will reply soon.</p>
+            <button type="button" class="btn btn-outline" id="sendAnother">Send Another Message</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Sayyam Ali. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/sayyam727" target="_blank">GitHub</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
