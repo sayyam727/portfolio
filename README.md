@@ -8,7 +8,21 @@
 🔗 **Live Website:** https://sayyam727.github.io/portfolio/
 
 ## About the Project
-A personal portfolio website that introduces me, shows my skills and projects, and lets visitors contact me through a validated contact form. The project is built step by step over the internship weeks.
+A multi-page personal portfolio website that introduces me, shows my skills and projects, and lets visitors contact me through a validated contact form. The project is built step by step over the internship weeks.
+
+## Week 3 Updates
+- **Separate pages** – the website is now split into 5 pages: Home, About, Skills, Projects and Contact. Clicking a menu item opens that page, and the current page is highlighted in the navbar.
+- **Home page** – hero section plus "Explore My Portfolio" cards that link to every page
+- **Working contact form** (`contact.html` + `script.js`):
+  - Name, Email and Message are required (marked with *), Subject is optional
+  - checks that required fields are filled
+  - checks that the email format is valid (e.g. name@gmail.com)
+  - live validation when you leave a field, and errors clear while you type
+  - cursor moves to the first wrong field
+  - message character counter (max 500)
+  - "Sending..." state on the button, then a success box with the visitor's name
+  - "Send Another Message" button to show the form again
+- **Form design** – card layout with required/optional labels, works on desktop and mobile
 
 ## Week 2 Updates
 - **About Me** – added university and more details, four info boxes
@@ -42,10 +56,14 @@ A personal portfolio website that introduces me, shows my skills and projects, a
 ## File Structure
 ```
 portfolio/
-├── index.html   # Page structure
-├── style.css    # Styling and responsive design
-├── script.js    # Mobile menu and form validation
-└── README.md    # Project info
+├── index.html      # Home page
+├── about.html      # About Me page
+├── skills.html     # Skills page
+├── projects.html   # Projects page
+├── contact.html    # Contact page with form
+├── style.css       # Styling and responsive design
+├── script.js       # Mobile menu and form validation
+└── README.md       # Project info
 ```
 
 ## How to Run
